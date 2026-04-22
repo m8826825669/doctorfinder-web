@@ -1,0 +1,187 @@
+# ============================================================
+# NEXT.JS / REACT APPLICATION - .gitignore
+# ============================================================
+
+# ── Dependencies ─────────────────────────────────────────────
+node_modules/
+.npm
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# ── Next.js Build Output ─────────────────────────────────────
+.next/
+out/
+build/
+dist/
+
+# ── Next.js Cache ────────────────────────────────────────────
+.next/cache/
+*.tsbuildinfo
+next-env.d.ts
+
+# ── Environment Variables ─────────────────────────────────────
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+.env.staging
+.env.staging.local
+.env*.local
+
+# ── Logs ─────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ── Runtime Data ─────────────────────────────────────────────
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ── Testing ──────────────────────────────────────────────────
+coverage/
+*.lcov
+.nyc_output/
+/test-results/
+/playwright-report/
+/playwright/.cache/
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+# ── TypeScript ───────────────────────────────────────────────
+*.tsbuildinfo
+
+# ── ESLint & Prettier Cache ───────────────────────────────────
+.eslintcache
+.stylelintcache
+.prettiercache
+
+# ── Editor & IDE ─────────────────────────────────────────────
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+
+# JetBrains (WebStorm, IntelliJ)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+\#*\#
+.\#*
+
+# ── OS Files ─────────────────────────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.directory
+.Trash-*
+
+# ── Package Manager Locks (keep only one) ────────────────────
+# Uncomment the ones you DON'T use to ignore them
+# package-lock.json   ← keep if using npm
+# yarn.lock           ← keep if using yarn
+# pnpm-lock.yaml      ← keep if using pnpm
+
+# ── Vercel ───────────────────────────────────────────────────
+.vercel/
+
+# ── Netlify ──────────────────────────────────────────────────
+.netlify/
+
+# ── AWS ──────────────────────────────────────────────────────
+.aws/
+.amplify/
+amplify/
+aws-exports.js
+
+# ── Firebase ─────────────────────────────────────────────────
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+.firebaserc
+
+# ── Supabase ─────────────────────────────────────────────────
+.supabase/
+
+# ── Prisma ───────────────────────────────────────────────────
+prisma/*.db
+prisma/*.db-journal
+
+# ── Storybook ────────────────────────────────────────────────
+storybook-static/
+.storybook/node_modules/
+
+# ── Bundle Analyzers ─────────────────────────────────────────
+.bundle-analyzer/
+bundle-analysis/
+stats.html
+stats.json
+
+# ── Sentry ───────────────────────────────────────────────────
+.sentryclirc
+
+# ── TailwindCSS ──────────────────────────────────────────────
+# (no ignores needed — config files should be committed)
+
+# ── Miscellaneous ────────────────────────────────────────────
+.cache/
+.parcel-cache/
+.turbo/
+.swc/
+.docusaurus/
+.serverless/
+.fusebox/
+.dynamodb/
+.tern-port
+.vscode-test/
+*.pem
+*.key
+*.cert
+*.crt
+!example.env
+!.env.example
+!.env.sample
